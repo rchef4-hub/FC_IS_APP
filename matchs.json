@@ -75,12 +75,6 @@
     "passeurs": "CLERC Enzo"
   },
   {
-    "date": "29/11/2026 14H30",
-    "adversaire": "Lasarjonc AS 3",
-    "lieu": "Extérieur",
-    "resultat": ""
-  },
-  {
     "date": "07/02/2027 14H30",
     "adversaire": "Biesles Us",
     "lieu": "Domicile",
@@ -90,6 +84,12 @@
     "date": "21/02/2027 14H30",
     "adversaire": "Nogent As 2",
     "lieu": "Domicile",
+    "resultat": ""
+  },
+    {
+    "date": "28/02/2027 14H30",
+    "adversaire": "Lasarjonc AS 3",
+    "lieu": "Extérieur",
     "resultat": ""
   },
   {
